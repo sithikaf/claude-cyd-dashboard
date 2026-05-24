@@ -55,7 +55,7 @@ Assumes Windows (PowerShell), Arduino IDE installed, and a CYD plugged in.
 
 ```powershell
 # 0. Clone and enter the repo
-git clone https://github.com/sithikf/claude-cyd-dashboard.git
+git clone https://github.com/sithikaf/claude-cyd-dashboard.git
 cd claude-cyd-dashboard
 
 # 1. Confirm the board (optional sanity check)
