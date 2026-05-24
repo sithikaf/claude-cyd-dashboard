@@ -45,6 +45,7 @@ PC (Python agent) ──► USB serial (auto-detect, 115200, JSON/line) ──�
 
 - **ESP32-2432S028R "Cheap Yellow Display" (CYD)** — ESP32-WROOM-32, 2.8"
   240×320 ILI9341 TFT, CH340 USB-serial (VID `1A86` / PID `7523`).
+  - The exact board used here: [AliExpress listing](https://www.aliexpress.com/item/1005012179357958.html).
 - Any USB-A to micro-USB cable that carries data (not just power).
 - The screen is rotated 180° in firmware (`setRotation(3)`) — the USB cable
   exits on the **right** of the screen when oriented correctly.
