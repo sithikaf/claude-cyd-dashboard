@@ -1,0 +1,20 @@
+# Python
+pc-agent/.venv/
+__pycache__/
+*.pyc
+
+# Office lock files
+~$*
+
+# IDE / editor noise
+.vscode/
+.idea/
+
+# Arduino build artifacts (rare to land here, but just in case)
+*.elf
+*.bin
+build/
+
+# OS noise
+Thumbs.db
+.DS_Store

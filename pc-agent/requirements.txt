@@ -1,0 +1,4 @@
+pyserial>=3.5
+psutil>=5.9
+nvidia-ml-py>=12.0
+wmi>=1.5.1
